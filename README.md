@@ -28,7 +28,7 @@ Currently learning and developing practical skills in:
 
 ## 🛠️ Technical Skills
 
-- **Data Analysis:** Microsoft Excel, SQL, Python (Learning), R (Learning)
+- **Data Analysis:** Microsoft Excel, SQL, Python (Learning), R
 - **Data Visualization:** Power BI, Tableau
 - **Data Preparation:** Power Query, Data Cleaning, Data Transformation
 - **Analytics:** Statistics, Exploratory Data Analysis (EDA)
