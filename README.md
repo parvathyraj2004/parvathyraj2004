@@ -52,6 +52,17 @@ Currently learning and developing practical skills in:
 - Created DAX measures, KPI cards, charts, and interactive slicers.
 - Explored active and churned customer patterns.
 
+## 🎓 Academic Projects
+
+### OmniSense – AI-Powered Assistive Application
+- A BCA main group project focused on supporting accessible communication.
+- Includes sign-language-to-text and voice-to-text features.
+- Project modules: Admin, User, and Counselling Team.
+- [View Project Repository](https://github.com/parvathyraj2004/OmniSense-AI-Assistive-Application)
+
+### Kudumbashree Management System
+- BCA mini project focused on managing Kudumbashree-related activities.
+
 ## 🎯 Career Objective
 
 Seeking an entry-level opportunity in Data Analytics where I can apply my analytical skills, technical knowledge, and problem-solving abilities while continuously learning and growing professionally.
