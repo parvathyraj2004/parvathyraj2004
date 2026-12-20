@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Parvathy Raj! 👋
 
-<!--
-**parvathyraj2004/parvathyraj2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | BCA Graduate
 
-Here are some ideas to get you started:
+I'm a BCA graduate passionate about Data Analytics, data visualization, and extracting meaningful insights from data. I enjoy working with datasets, creating interactive dashboards, and solving real-world problems through data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎓 Education
+
+- **Bachelor of Computer Applications (BCA)**
+- University of Kerala
+- CGPA: 8.84
+- University Rank: 6th
+
+## 📚 Professional Training
+
+**Data Analytics – Techolas Technologies**
+
+Currently learning and developing practical skills in:
+- Advanced Microsoft Excel
+- Power BI
+- Tableau
+- SQL
+- Statistics
+- Python
+- R
+
+## 🛠️ Technical Skills
+
+- **Data Analysis:** Microsoft Excel, SQL, Python (Learning), R (Learning)
+- **Data Visualization:** Power BI, Tableau
+- **Data Preparation:** Power Query, Data Cleaning, Data Transformation
+- **Analytics:** Statistics, Exploratory Data Analysis (EDA)
+- **Other Skills:** Pivot Tables, DAX, Dashboard Development
+
+## 📊 Data Analytics Projects
+
+### 1. Hospital Operations Analytics Dashboard
+- Developed an Excel dashboard to analyze hospital operations.
+- Analyzed bed utilization, emergency room flow, patient analytics, and triage bottlenecks.
+- Used Pivot Tables, Pivot Charts, Slicers, and Timeline.
+
+### 2. Smart City Traffic Analysis
+- Analyzed urban traffic patterns and transportation trends using Tableau.
+- Explored traffic volume, congestion, vehicle speed, and travel time.
+- Created interactive visualizations and a dashboard.
+
+### 3. Netflix Customer Churn & Subscription Behaviour Analysis
+- Analyzed customer churn and subscription behaviour using Power BI.
+- Used Power Query for data cleaning and transformation.
+- Created DAX measures, KPI cards, charts, and interactive slicers.
+- Explored active and churned customer patterns.
+
+## 🎯 Career Objective
+
+Seeking an entry-level opportunity in Data Analytics where I can apply my analytical skills, technical knowledge, and problem-solving abilities while continuously learning and growing professionally.
+
+## 📫 Connect With Me
+
+- **GitHub:** [github.com/parvathyraj2004](https://github.com/parvathyraj2004)
+
+---
+
+⭐ Thank you for visiting my profile!
